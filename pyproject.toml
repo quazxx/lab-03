@@ -14,3 +14,4 @@ line-length = 88
 [tool.mypy]
 python_version = "3.14"
 disallow_untyped_defs = true
+explicit_package_bases = true

@@ -8,3 +8,5 @@ repos:
     rev: v2.4.1
     hooks:
       - id: mypy
+        args: [--explicit-package-bases]
+        additional_dependencies: [pytest]
