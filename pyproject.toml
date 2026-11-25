@@ -1,0 +1,16 @@
+[project]
+name = "transport-catalog"
+version = "0.1.0"
+requires-python = ">=3.12"
+ 
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+target-version = "py314"
+line-length = 88
+
+[tool.mypy]
+python_version = "3.14"
+disallow_untyped_defs = true
