@@ -31,7 +31,7 @@ def test_duplicate_error() -> None:
     route2 = Route("m1", "Замоскворецкая", "Метро", "1938", "Сокол", "Автозаводская")
     catalog = Catalog()
     catalog.add(route1)
-    with pytest.raises(DuplicateIdError): 
+    with pytest.raises(DuplicateIdError):
         catalog.add(route2)
     assert len(catalog) == 1
 
@@ -99,11 +99,11 @@ def test_get_no_str() -> None:
     """Ошибка неверного типа данных."""
     catalog = Catalog()
     with pytest.raises(CatalogError):
-        catalog.get(1)  # type: ignore[arg-type] 
+        catalog.get(1)  # type: ignore[arg-type]
 
 
 def test_add_not_route() -> None:
     """Объект не является маршрутом."""
     catalog = Catalog()
     with pytest.raises(InvalidRouteError):
-        catalog.add("не маршрут")  # type: ignore[arg-type] 
+        catalog.add("не маршрут")  # type: ignore[arg-type]
